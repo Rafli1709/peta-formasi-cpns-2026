@@ -2,7 +2,7 @@
 
 An unofficial one-page website about Indonesia's 2026 civil servant selection (Seleksi CASN Nasional 2026, CPNS). It uses public data from the SSCASN portal and from official announcements, and helps a job seeker find the positions (formasi) that fit them, compare salaries and competition, and see the schedule and rules in one place.
 
-*Situs tidak resmi, memakai data publik SSCASN (data portal per 13 Desember 2026, pelamar BKN per 11 Desember 2026).*
+*Situs tidak resmi, memakai data publik SSCASN (data portal per 13 Desember 2026, jumlah formasi dicek ulang 19 Desember 2026; pelamar BKN per 18 Desember 2026).*
 
 The site is in Indonesian. It is not affiliated with BKN, KemenPANRB or any agency. Always check the official portal, [sscasn.bkn.go.id](https://sscasn.bkn.go.id), before you apply.
 
